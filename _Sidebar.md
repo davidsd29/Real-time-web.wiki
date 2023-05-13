@@ -1,0 +1,5 @@
+* [Home](https://github.com/davidsd29/Real-Time-Web/wiki/Home)
+* [Game](https://github.com/davidsd29/Real-Time-Web/wiki/Game)
+* [Sockets](https://github.com/davidsd29/Real-Time-Web/wiki/Sockets)
+* [API](https://github.com/davidsd29/Real-Time-Web/wiki/API)
+* [Diagram](https://github.com/davidsd29/Real-Time-Web/wiki/Diagram)
